@@ -1,0 +1,72 @@
+:root{--paper:#f6f2ea;--ink:#1c2220;--green:#1f4a3d;--green-l:#d9e4dc;--rule:#cdc4b2;--muted:#4f5652}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 "Public Sans",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+a{color:var(--green);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.contact a:focus-visible{outline-color:#fff}
+.inner{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+
+.preview{background:var(--ink);color:var(--paper);font-size:.8125rem;text-align:center;padding:.4rem 1rem}
+.preview a{color:#b9d3c4}
+
+.top{border-bottom:1px solid var(--rule)}
+.top .inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1.5rem;padding-top:1rem;padding-bottom:1rem}
+.name{font-family:"Libre Caslon Text",Georgia,serif;font-size:1.375rem;color:var(--ink);text-decoration:none}
+.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;font-size:.9375rem}
+.top nav a{color:var(--ink);text-decoration:none;padding:.25rem 0}
+.top nav a:hover{text-decoration:underline}
+.top nav .portal{color:var(--green);font-weight:600}
+
+.hero{display:grid;gap:2.5rem;padding-top:3.5rem;padding-bottom:4rem}
+.kicker{margin:0 0 1rem;font-size:.875rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(2.25rem,6vw,3.75rem);max-width:15ch}
+.lead{font-size:1.1875rem;max-width:34rem;margin:1.25rem 0 2rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:0}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:600;padding:.85rem 1.4rem;border:2px solid var(--green);border-radius:4px}
+.btn:hover{background:#163a30;border-color:#163a30}
+.btn-line{background:transparent;color:var(--green)}
+.btn-line:hover{background:var(--green-l)}
+
+.card{background:#fff;border:1px solid var(--rule);border-top:4px solid var(--green);padding:1.5rem 1.5rem 1.25rem;align-self:start}
+.card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.25rem}
+.card dt{font-size:.8125rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding-top:.15rem}
+.card dd{margin:0;overflow-wrap:anywhere}
+.card-portal{margin:1.25rem 0 0;padding-top:1rem;border-top:1px solid var(--rule);font-size:.9375rem}
+
+.services{background:#fff;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:4rem 0}
+h2{font-size:clamp(1.75rem,4vw,2.5rem);margin-bottom:2rem}
+.ledger{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.ledger li{display:grid;gap:.35rem 2rem;padding:1.25rem 0;border-bottom:1px solid var(--rule)}
+.ledger h3{font-size:1.25rem}
+.ledger p{margin:0;max-width:42rem;color:var(--muted)}
+
+.about{padding-top:4rem;padding-bottom:4rem;display:grid;gap:0 3rem}
+.about-text p{margin:0 0 1rem;font-size:1.125rem;max-width:40rem}
+
+.reviews{padding:0 0 4rem}
+.quotes{display:grid;gap:1.5rem}
+figure{margin:0;padding:1.5rem;border-left:3px solid var(--green);background:#fff}
+blockquote{margin:0}
+blockquote p{margin:0}
+figcaption{margin-top:.85rem;font-weight:600;font-size:.9375rem}
+
+.contact{background:var(--green);color:#fff;padding:4rem 0}
+.contact a{color:#fff}
+.contact p{margin:0 0 .6rem}
+.contact .big{font-family:"Libre Caslon Text",Georgia,serif;font-size:clamp(1.75rem,5vw,2.25rem);margin:1rem 0}
+.contact-grid{display:grid;gap:2rem}
+iframe{display:block;width:100%;max-width:100%;height:320px;border:0;background:#ddd}
+
+footer{padding-top:1.5rem;padding-bottom:2rem;font-size:.875rem;color:var(--muted)}
+
+@media (min-width:760px){
+  .hero{grid-template-columns:1fr 22rem;align-items:end;padding-top:5rem;padding-bottom:5rem}
+  .ledger li{grid-template-columns:16rem 1fr}
+  .about{grid-template-columns:16rem 1fr}
+  .about h2{margin-bottom:0}
+  .quotes{grid-template-columns:repeat(3,1fr)}
+  .contact-grid{grid-template-columns:1fr 1.3fr;align-items:center}
+}
